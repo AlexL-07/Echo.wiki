@@ -1,6 +1,6 @@
 Echo, a Discord clone, is a communication application that allows users to chat via text with friends and others who share a similar interest through shared servers and direct messages. 
 
-### 1. Hosting (12/23/2022)
+### 1. Hosting (12/23/2022, 1 day)
 ### 2. New account and server creation, login, and guest/demo login (12/26/2022, 2 days)
 * Users can sign up, sign in, and log out
 * Users can use a demo login to try the application
