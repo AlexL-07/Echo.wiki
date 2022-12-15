@@ -9,17 +9,18 @@ Echo, a Discord clone, is a communication application that allows users to chat 
 * Users can't access servers without being logged in  
 ### 3. Make channels in servers (1/2/2023, 1 day)
 * Logged in users can make new channels in servers that they are a part of
-### 3. Live messaging in servers and channels (1/3/2023, 4 days)
+* These channels can be accessed by other users of the same server
+### 4. Live messaging in servers and channels (1/3/2023, 4 days)
 * Logged in users can message each other in the servers and channels 
-### 4. User profile page (1/7/2023, 1 day)
+### 5. User profile page (1/7/2023, 1 day)
 * Users have a public profile page to display their interests
-### 5. Search users (1/8/2023, 0.5 day)
+### 6. Search users (1/8/2023, 0.5 day)
 * Logged in users can search for each other either through the servers or by their usernames
-### 6. Adding other users as friends (1/8/2023, 0.5 day)
+### 7. Adding other users as friends (1/8/2023, 0.5 day)
 * Logged in users can add each other as friends through the profile pages
-### 7. Direct messages between users (1/10/2023, 2 days)
+### 8. Direct messages between users (1/10/2023, 2 days)
 * Logged in users can direct message each other if they are friends
-### 8. Add emojis and reactions to messages (1/12/2023, 2 days)
+### 9. Add emojis and reactions to messages (1/12/2023, 2 days)
 * Users can react to each other's messages with emojis
-### 9. Production README (1/13/2023, 0.5 day)
+### 10. Production README (1/13/2023, 0.5 day)
 
