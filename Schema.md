@@ -51,3 +51,4 @@
 | name        | string    | index, min: 3                |
 | is_public   | boolean   | index, not null, unique      |
 | created_at  | datetime  | not null                     |
+| updated_at  | datetime  | not null                     |
