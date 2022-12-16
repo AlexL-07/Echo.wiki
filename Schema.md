@@ -32,3 +32,13 @@
 | content             | string    | not null                     |
 | created_at          | datetime  | not null                     |
 | updated_at          | datetime  | not null                     |
+
+### servers
+| Column Name | Data Type | Details                      |
+|-------------|-----------|------------------------------|
+| id          | integer   | primary key, not null        |
+| owner_id    | integer   | foreign key, index, not null |
+| name        | string    | index, min: 3                |
+| is_public   | boolean   | index, not null, unique      |
+| created_at  | datetime  | not null                     |
+| updated_at  | datetime  | not null                     |
