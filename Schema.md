@@ -21,3 +21,14 @@
 | creator_id  | integer   | foreign key, index, not null |
 | created_at  | datetime  | not null                     |
 | updated_at  | datetime  | not null                     |
+
+### messages
+| Column Name         | Data Type | Details                      |
+|---------------------|-----------|------------------------------|
+| id                  | integer   | primary key, not null        |
+| message_location_id | integer   | foreign key, index, not null |
+| creator_id          | integer   | foreign key, index, not null |
+| replied_messaged_id | integer   | foreign key, index, not null |
+| content             | string    | not null                     |
+| created_at          | datetime  | not null                     |
+| updated_at          | datetime  | not null                     |
