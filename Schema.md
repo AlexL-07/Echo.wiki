@@ -3,7 +3,7 @@
 ### users
 | Column Name      | Data Type | Details                                                        |
 |------------------|-----------|----------------------------------------------------------------|
-| id               | bigint    | primary key, not null                                          |
+| `id`               | bigint    | primary key, not null                                          |
 | username         | string    | index, not null, unique                                        |
 | user_tag         | string    | not null, min: 4                                               |
 | status           | string    | not null,  inclusion:  {online, do not disturb, away, offline} |
