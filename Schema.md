@@ -1,6 +1,6 @@
 # Tables
 
-### **users**
+### `users`
 | Column Name      | Data Type | Details                                                        |
 |------------------|-----------|----------------------------------------------------------------|
 | `id`               | bigint    | primary key, not null                                          |
