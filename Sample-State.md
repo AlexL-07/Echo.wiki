@@ -108,25 +108,20 @@
                id: 3,
                creator_id: 1,
                message_location_id: 1,
-               replied_message_id: 2,
+               replied_message_id: null,
                content: "That is extremely mean"
+            },
+
             },
             4: { 
                id: 4,
-               creator_id: 3,
-               message_location_id: 2,
-               replied_message_id: null,
-               content: "Wow"
-            },
-            5: { 
-               id: 5,
-               creator_id: 2,
+               creator_id: 1,
                message_location_id: 3,
                replied_message_id: null,
                content: "POWER"
             }     
        },
-       allIds: [1,2,3,4,5]
+       allIds: [1,2,3,4]
     },
 
     // Join Tables
