@@ -26,7 +26,6 @@
        },
        allIds: [1,2,3]
     },
-
     servers: {
        byId: {
             1: { 
@@ -44,7 +43,6 @@
        },
        allIds: [1,2]
     },
-    
     channels: {
        byId: {
             1: { 
@@ -65,7 +63,6 @@
        },
        allIds: [1,2,3]
     },
-
     conversations: {
        byId: {
             1: { 
@@ -87,7 +84,6 @@
        },
        allIds: [1,2,3]
     },
-
     messages: {
        byId: {
             1: { 
@@ -128,18 +124,14 @@
        },
        allIds: [1,2,3,4,5]
     },
-
-
     // Join Tables
     server_memberships: { byId: {}, allIds: [] }, 
     conversation_participants: { byId: {}, allIds: [] },
     friendships : { byId: {}, allIds: [] },
   },
-
   session: {
     currentUserId: 1
   },
-
   errors: {
     login: ["Invalid email or password"]
   }
