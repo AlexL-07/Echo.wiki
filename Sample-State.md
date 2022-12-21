@@ -136,5 +136,5 @@
 
   errors: {
     login: ["Invalid email or password"]
-  }
+  },
 }
