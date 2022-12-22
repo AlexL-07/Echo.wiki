@@ -7,13 +7,14 @@
     * `UserForm`
 * `/home`
     * `ServerIndex`
+* `/direct_messages`
+    * `ConversationsIndex`
 * `/servers/new`
     * `ServerForm`
 * `/servers/:server_id/edit`
     * `ServerForm`
 * `/servers/:server_name`
     * `ChannelIndex`
-    * `MessageIndex`
 * `/channels/new`
     * `ChannelForm`
 * `/channels/:channel_id/edit`
