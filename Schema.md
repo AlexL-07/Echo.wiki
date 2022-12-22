@@ -44,7 +44,6 @@
 | `id`                  | bigint    | primary key, not null        |
 | `message_location_id` | bigint    | foreign key, index, not null |
 | `creator_id`          | bigint    | foreign key, index, not null |
-| `replied_messaged_id` | bigint    | foreign key, index, not null |
 | `content`             | string    | not null                     |
 | `created_at`          | datetime  | not null                     |
 | `updated_at`          | datetime  | not null                     |
@@ -54,7 +53,6 @@
 * `belongs_to`:
     * `creator`
     * `message_location`
-    * `replied_message`, `optional`
 * `has_many`:
     * `channels`
     * `members`
