@@ -64,7 +64,7 @@
 | `id`          | integer   | primary key, not null        |
 | `owner_id`    | integer   | foreign key, index, not null |
 | `name`        | string    | index, min: 3                |
-| `is_public`   | boolean   | index, not null, unique      |
+| `is_public`   | boolean   | index, not null.             |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 * index on `owner_id`, `name`
