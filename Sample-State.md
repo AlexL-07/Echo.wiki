@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     users: {
@@ -134,3 +135,4 @@
     login: ["Invalid email or password"]
   },
 }
+```
