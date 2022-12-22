@@ -14,7 +14,7 @@
 | `updated_at`       | datetime  | not null                                                       |
 * password should have a minimum length of 8, and include at least one uppercase character and a special character
 * password cannot be the same as your username
-* index on `username`, `email`, `session_token`, `unique: true`
+* index on `user_tag`, `email`, `session_token`, `unique: true`
 * `has_many`:
     * `friended_users`
     * `server_memberships`
