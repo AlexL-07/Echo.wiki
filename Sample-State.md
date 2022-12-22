@@ -94,21 +94,18 @@
                id: 1,
                creator_id: 1,
                message_location_id: 1,
-               replied_message_id: null,
                content: "The soul society is being invaded."
             },
             2: { 
                id: 2,
                creator_id: 2,
                message_location_id: 1,
-               replied_message_id: 1,
                content: "I like swords."
             },
             3: { 
                id: 3,
                creator_id: 1,
                message_location_id: 1,
-               replied_message_id: null,
                content: "That is extremely mean"
             },
 
@@ -117,7 +114,6 @@
                id: 4,
                creator_id: 1,
                message_location_id: 3,
-               replied_message_id: null,
                content: "POWER"
             }     
        },
