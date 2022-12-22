@@ -1,4 +1,4 @@
-```
+```js
 {
   entities: {
     users: {
