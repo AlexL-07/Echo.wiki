@@ -20,4 +20,4 @@
 * `/channels/:channel_id/edit`
     * `ChannelForm`
 * `/users/:user_id`
-    * `UsersShow`
+    * `UserShow`
