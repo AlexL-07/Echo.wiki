@@ -34,13 +34,6 @@
 * PATCH /api/messages/:messageId
 * DELETE /api/messages/:messageId
 
-### `direct_messages`
-* GET /api/direct_messages
-* GET /api/direct_messages/:directMessageId
-* POST /api/direct_messages
-* PATCH /api/direct_messages/:directMessageId
-* DELETE /api/direct_messages/:directMessageId
-
 ### `conversations`
 * GET /api/conversations
 * GET /api/conversations/:conversationId
