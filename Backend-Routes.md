@@ -28,8 +28,6 @@
 * DELETE /api/channels/:channelId
 
 ### `messages`
-* GET /api/messages
-* GET /api/message/:messageId
 * POST /api/messages
 * PATCH /api/messages/:messageId
 * DELETE /api/messages/:messageId
